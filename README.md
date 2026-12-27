@@ -1,19 +1,19 @@
-<a href="https://github.com/DenRakEiw/scumble">
-  <img src="assets/terminal.svg" width="100%" alt="A terminal: whoami prints denrakeiw, open-source tools for people who make pictures with AI; scumble --help prints an AI-native image editor for ComfyUI and the models you already use; git clone https://github.com/DenRakEiw/scumble">
+<a href="https://github.com/scumble-app/scumble">
+  <img src="assets/terminal.svg" width="100%" alt="A terminal: whoami prints denrakeiw, open-source tools for people who make pictures with AI; scumble --help prints an AI-native image editor for ComfyUI and the models you already use; git clone https://github.com/scumble-app/scumble">
 </a>
 
 ### `> now shipping: scumble`
 
-<a href="https://github.com/DenRakEiw/scumble">
-  <img src="https://raw.githubusercontent.com/DenRakEiw/scumble/main/docs/images/readme/workflow.gif" width="100%" alt="Scumble: one key visual built in the editor, its layers landing one by one: the generated and upscaled base, the wheels inpainted from a reference photo, a detail pass tile by tile, the face and the shoes swapped from references, the Realism Pass">
+<a href="https://github.com/scumble-app/scumble">
+  <img src="https://raw.githubusercontent.com/scumble-app/scumble/main/docs/images/readme/workflow.gif" width="100%" alt="Scumble: one key visual built in the editor, its layers landing one by one: the generated and upscaled base, the wheels inpainted from a reference photo, a detail pass tile by tile, the face and the shoes swapped from references, the Realism Pass">
 </a>
 
 <p>
-  <a href="https://github.com/DenRakEiw/scumble"><img alt="Stars" src="https://img.shields.io/github/stars/DenRakEiw/scumble?style=for-the-badge&labelColor=1B1714&color=C4643A&logo=github&logoColor=EFE7DA"></a>
-  <a href="https://github.com/DenRakEiw/scumble/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/DenRakEiw/scumble?style=for-the-badge&labelColor=1B1714&color=C4643A&label=release"></a>
-  <a href="https://github.com/DenRakEiw/scumble/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/DenRakEiw/scumble/total?style=for-the-badge&labelColor=1B1714&color=C4643A"></a>
-  <a href="https://github.com/DenRakEiw/scumble/blob/main/LICENSE"><img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-C4643A?style=for-the-badge&labelColor=1B1714"></a>
-  <a href="https://github.com/DenRakEiw/scumble#agents-can-drive-it"><img alt="MCP: 124 tools" src="https://img.shields.io/badge/MCP-124%20tools-C4643A?style=for-the-badge&labelColor=1B1714"></a>
+  <a href="https://github.com/scumble-app/scumble"><img alt="Stars" src="https://img.shields.io/github/stars/scumble-app/scumble?style=for-the-badge&labelColor=1B1714&color=C4643A&logo=github&logoColor=EFE7DA"></a>
+  <a href="https://github.com/scumble-app/scumble/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/scumble-app/scumble?style=for-the-badge&labelColor=1B1714&color=C4643A&label=release"></a>
+  <a href="https://github.com/scumble-app/scumble/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/scumble-app/scumble/total?style=for-the-badge&labelColor=1B1714&color=C4643A"></a>
+  <a href="https://github.com/scumble-app/scumble/blob/main/LICENSE"><img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-C4643A?style=for-the-badge&labelColor=1B1714"></a>
+  <a href="https://github.com/scumble-app/scumble#agents-can-drive-it"><img alt="MCP: 124 tools" src="https://img.shields.io/badge/MCP-124%20tools-C4643A?style=for-the-badge&labelColor=1B1714"></a>
 </p>
 
 ```diff
@@ -26,7 +26,22 @@
 - accounts, subscriptions
 ```
 
-**[⭐ Star it](https://github.com/DenRakEiw/scumble)** &nbsp;·&nbsp; **[⬇ Download](https://github.com/DenRakEiw/scumble/releases/latest)** &nbsp;·&nbsp; **[Microsoft Store](https://apps.microsoft.com/detail/9NDBTNNMXF2R)** &nbsp;·&nbsp; **[Manual, videos, dev blog](https://www.denrakeiw.com/scumble)**
+**[⭐ Star it](https://github.com/scumble-app/scumble)** &nbsp;·&nbsp; **[⬇ Download](https://github.com/scumble-app/scumble/releases/latest)** &nbsp;·&nbsp; **[Microsoft Store](https://apps.microsoft.com/detail/9NDBTNNMXF2R)** &nbsp;·&nbsp; **[Manual, videos, dev blog](https://www.denrakeiw.com/scumble)**
+
+### `> recent research & upstream`
+
+<p>
+  <a href="https://zenodo.org/records/25649405"><img alt="Zenodo Preprint" src="https://img.shields.io/badge/Zenodo-21p_Preprint-C4643A?style=for-the-badge&labelColor=1B1714"></a>
+  <a href="https://github.com/DenRakEiw/deft-sqp-mujoco"><img alt="Repo: deft-sqp-mujoco" src="https://img.shields.io/badge/Repo-deft--sqp--mujoco-C4643A?style=for-the-badge&labelColor=1B1714&logo=github&logoColor=EFE7DA"></a>
+  <a href="https://www.youtube.com/watch?v=QcB-DmFSXFo"><img alt="Showreel: 1080p" src="https://img.shields.io/badge/Showreel-1080p-C4643A?style=for-the-badge&labelColor=1B1714&logo=youtube&logoColor=EFE7DA"></a>
+  <a href="https://github.com/google-deepmind/mujoco/pull/4240"><img alt="Upstream PR: google-deepmind/mujoco #4240" src="https://img.shields.io/github/pulls/detail/state/google-deepmind/mujoco/4240?style=for-the-badge&labelColor=1B1714&color=C4643A&logo=github&logoColor=EFE7DA&label=google--deepmind%2Fmujoco%20%234240"></a>
+</p>
+
+```diff
++ MuJoCo 3.10 contact non-smoothness study: 37 N Kelvin-Voigt damping cliff (15 mm shift from 2 nm), torque-limit jumps & 11-39% dead RL actions
++ Exact causal desaturation (0-bit trajectory invariance) + controlled ablations on 14-DOF biped, 29-DOF Unitree G1, Shadow Hand & Faive Hand
++ Upstream C engine patch submitted to google-deepmind/mujoco (#4240): stateless actuator forcerange & mjDSBL_CLAMPCTRL in mjd_transitionFD
+```
 
 ### `> neofetch`
 
