@@ -31,7 +31,7 @@
 ### `> recent research & upstream`
 
 <p>
-  <a href="https://zenodo.org/records/25649405"><img alt="Zenodo Preprint" src="https://img.shields.io/badge/Zenodo-21p_Preprint-C4643A?style=for-the-badge&labelColor=1B1714"></a>
+  <a href="https://zenodo.org/records/25649405"><img alt="Zenodo Preprint" src="https://img.shields.io/badge/Zenodo-29p_Preprint-C4643A?style=for-the-badge&labelColor=1B1714"></a>
   <a href="https://github.com/DenRakEiw/deft-sqp-mujoco"><img alt="Repo: deft-sqp-mujoco" src="https://img.shields.io/badge/Repo-deft--sqp--mujoco-C4643A?style=for-the-badge&labelColor=1B1714&logo=github&logoColor=EFE7DA"></a>
   <a href="https://www.youtube.com/watch?v=QcB-DmFSXFo"><img alt="Showreel: 1080p" src="https://img.shields.io/badge/Showreel-1080p-C4643A?style=for-the-badge&labelColor=1B1714&logo=youtube&logoColor=EFE7DA"></a>
   <a href="https://github.com/google-deepmind/mujoco/pull/4240"><img alt="Upstream PR: google-deepmind/mujoco #4240" src="https://img.shields.io/github/pulls/detail/state/google-deepmind/mujoco/4240?style=for-the-badge&labelColor=1B1714&color=C4643A&logo=github&logoColor=EFE7DA&label=google--deepmind%2Fmujoco%20%234240"></a>
