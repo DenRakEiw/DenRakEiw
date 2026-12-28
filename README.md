@@ -57,6 +57,7 @@
   <a href="https://www.denrakeiw.com/scumble"><img src="https://img.shields.io/badge/denrakeiw.com-1B1714?style=for-the-badge&logo=safari&logoColor=D08967"></a>
   <a href="https://www.linkedin.com/in/dennis-schoeneberg/"><img src="https://img.shields.io/badge/LinkedIn-1B1714?style=for-the-badge&logo=linkedin&logoColor=D08967"></a>
   <a href="https://civitai.com/user/denrakeiw"><img src="https://img.shields.io/badge/Civitai-1B1714?style=for-the-badge&logo=civitai&logoColor=D08967"></a>
+  <a href="https://orcid.org/0009-0002-4087-539X"><img src="https://img.shields.io/badge/ORCID-1B1714?style=for-the-badge&logo=orcid&logoColor=D08967"></a>
   <a href="https://huggingface.co/DenRakEiw"><img src="https://img.shields.io/badge/Hugging%20Face-1B1714?style=for-the-badge&logo=huggingface&logoColor=D08967"></a>
   <a href="https://denrakeiw.itch.io"><img src="https://img.shields.io/badge/itch.io-1B1714?style=for-the-badge&logo=itchdotio&logoColor=D08967"></a>
 </p>
